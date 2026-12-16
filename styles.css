@@ -48,12 +48,18 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 0;
+  overflow: hidden;
+  touch-action: none;
 }
 
 #stored-image {
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
 }
 
 .action-btn {
